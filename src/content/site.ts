@@ -35,7 +35,7 @@ export const contact = {
   fieldPhone: "+234 812 967 1480",
   fieldPhoneHref: "tel:+2348129671480",
   emails: [
-    { label: "General enquiries", address: "info@justusedtech.org" },
+    { label: "General enquiries", address: "collabs@justusedtech.org" },
     { label: "Partnerships", address: "collabs@justusedtech.org" },
   ],
   /**
