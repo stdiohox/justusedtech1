@@ -142,7 +142,7 @@ export const teamGroups: TeamGroup[] = [
     /*
       Pinned to the roster list. This group was mixed until Olumide Kolawole's photograph
       arrived and so had no choice; now that everyone here has one it would otherwise flip to
-      the accordion, which is not what it should do. Seven faces is a long accordion, the
+      the accordion, which is not what it should do. Eight faces is a long accordion, the
       client picked this layout for the US Team by asking for it to match this section, and
       the page changing shape because a photograph arrived is not a decision anybody made.
     */
@@ -166,9 +166,8 @@ export const teamGroups: TeamGroup[] = [
       },
       /*
         Eniola Adewodu and Esther Fashola sat here. Removed on 2026-12-01: the client says they
-        are no longer part of the team, and their photographs went with them. Judith takes the
-        first of their two slots. The HR lead is meant to take the second, and is held until the
-        client sends her full name, title, and photograph.
+        are no longer part of the team, and their photographs went with them. Judith and
+        Emmanuella take their two slots.
       */
       {
         name: "Judith Akpochafo",
@@ -176,6 +175,14 @@ export const teamGroups: TeamGroup[] = [
         photo: {
           src: "/team/judith-akpochafo.jpg",
           alt: "Judith Akpochafo, Admin Support at JustUsedTech",
+        },
+      },
+      {
+        name: "Emmanuella Duoku",
+        role: "HR & Legal Support",
+        photo: {
+          src: "/team/emmanuella-duoku.jpg",
+          alt: "Emmanuella Duoku, HR and Legal Support at JustUsedTech",
         },
       },
       {
